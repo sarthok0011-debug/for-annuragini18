@@ -73,58 +73,17 @@
     </div>
 
     <script>
-        // FULL 10 BIOMES WITH COMPLETE POETRY
         const BIOMES = [
-            { 
-                id: 'spring', title: "1. The Spring Dawn", 
-                poetry: "Like the first gentle light of spring, your smile awakens a thousand sleeping blossoms. In this quiet morning breeze, every floating petal dances to the rhythm of my heart.", 
-                bgTop: "#1a0b16", bgBot: "#401d2d", tTrunk: "#2b1c21", tLeaf: "#ffb3c6", weather: 'sakura' 
-            },
-            { 
-                id: 'summer', title: "2. The Summer Zen", 
-                poetry: "In the quiet warmth of summer rain, we find our shelter. Like this enduring bonsai, our roots grow deeper, nourished safely by the simplest moments we share.", 
-                bgTop: "#08120e", bgBot: "#162b21", tTrunk: "#2d241c", tLeaf: "#265431", weather: 'rain' 
-            },
-            { 
-                id: 'autumn', title: "3. Autumn Twilight", 
-                poetry: "The crimson leaves surrender to the autumn wind, yet my memories of you hold fast. Like the fading golden sunset, your warmth lingers long after the day is done.", 
-                bgTop: "#2b0a06", bgBot: "#521b10", tTrunk: "#1f1412", tLeaf: "#d94227", weather: 'leaves' 
-            },
-            { 
-                id: 'winter', title: "4. Winter Solstice", 
-                poetry: "Even in the coldest snow, the pine stands tall. You are my quiet strength in freezing winters, a beautiful stillness that brings absolute peace to my restless soul.", 
-                bgTop: "#060912", bgBot: "#1b273d", tTrunk: "#171a21", tLeaf: "#ffffff", weather: 'snow' 
-            },
-            { 
-                id: 'desert', title: "5. Desert Mirage", 
-                poetry: "Through storms of sand and barren lands, true love thrives against all odds. Like an oasis in a ruthless desert, you are my sanctuary of hope and survival.", 
-                bgTop: "#331604", bgBot: "#733610", tTrunk: "#4a331c", tLeaf: "#96834d", weather: 'sand' 
-            },
-            { 
-                id: 'enchanted', title: "6. Enchanted Midnight", 
-                poetry: "Under the velvet sky, fireflies weave magic into the dark. In the enchanted silence of the night, your presence is the only glowing light guiding me home.", 
-                bgTop: "#04020a", bgBot: "#120926", tTrunk: "#150f1a", tLeaf: "#d699ff", weather: 'fireflies' 
-            },
-            { 
-                id: 'monsoon', title: "7. Monsoon Tempest", 
-                poetry: "Let the heavy rains pour and the tempest howl. Beneath the turbulent skies, our shelter is built of unwavering trust, washing away all lingering doubts.", 
-                bgTop: "#091217", bgBot: "#1e313d", tTrunk: "#1a1f21", tLeaf: "#1c3836", weather: 'heavy_rain' 
-            },
-            { 
-                id: 'golden', title: "8. The Golden Hour", 
-                poetry: "Caught in the amber embrace of the setting sun, every leaf turns to gold. With you, every fleeting second is frozen into an eternity of flawless warmth.", 
-                bgTop: "#3d2105", bgBot: "#874d12", tTrunk: "#2e1c0d", tLeaf: "#ffd059", weather: 'leaves' 
-            },
-            { 
-                id: 'mystic', title: "9. The Mystic Fog", 
-                poetry: "Lost in a sea of white mist, the world fades away into shadows. Yet, I need no map or compass, for my heart instinctively knows the path back to yours.", 
-                bgTop: "#181a1c", bgBot: "#343a40", tTrunk: "#0a0a0a", tLeaf: "#6c757d", weather: 'mist' 
-            },
-            { 
-                id: 'glow', title: "10. Bioluminescent Grove", 
-                poetry: "In the deepest shadows, life finds a spectacular way to glow. Like a forest lit by neon dreams, your love brings vibrant, cosmic colors to the darkest corners of my soul.", 
-                bgTop: "#010807", bgBot: "#041713", tTrunk: "#0c1f19", tLeaf: "#00ffaa", weather: 'fireflies' 
-            }
+            { id: 'spring', title: "1. The Spring Dawn", poetry: "Like the first gentle light of spring, your smile awakens a thousand sleeping blossoms. In this quiet morning breeze, every floating petal dances to the rhythm of my heart.", bgTop: "#1a0b16", bgBot: "#401d2d", tTrunk: "#2b1c21", tLeaf: "#ffb3c6", weather: 'sakura' },
+            { id: 'summer', title: "2. The Summer Zen", poetry: "In the quiet warmth of summer rain, we find our shelter. Like this enduring bonsai, our roots grow deeper, nourished safely by the simplest moments we share.", bgTop: "#08120e", bgBot: "#162b21", tTrunk: "#2d241c", tLeaf: "#265431", weather: 'rain' },
+            { id: 'autumn', title: "3. Autumn Twilight", poetry: "The crimson leaves surrender to the autumn wind, yet my memories of you hold fast. Like the fading golden sunset, your warmth lingers long after the day is done.", bgTop: "#2b0a06", bgBot: "#521b10", tTrunk: "#1f1412", tLeaf: "#d94227", weather: 'leaves' },
+            { id: 'winter', title: "4. Winter Solstice", poetry: "Even in the coldest snow, the pine stands tall. You are my quiet strength in freezing winters, a beautiful stillness that brings absolute peace to my restless soul.", bgTop: "#060912", bgBot: "#1b273d", tTrunk: "#171a21", tLeaf: "#ffffff", weather: 'snow' },
+            { id: 'desert', title: "5. Desert Mirage", poetry: "Through storms of sand and barren lands, true love thrives against all odds. Like an oasis in a ruthless desert, you are my sanctuary of hope and survival.", bgTop: "#331604", bgBot: "#733610", tTrunk: "#4a331c", tLeaf: "#96834d", weather: 'sand' },
+            { id: 'enchanted', title: "6. Enchanted Midnight", poetry: "Under the velvet sky, fireflies weave magic into the dark. In the enchanted silence of the night, your presence is the only glowing light guiding me home.", bgTop: "#04020a", bgBot: "#120926", tTrunk: "#150f1a", tLeaf: "#d699ff", weather: 'fireflies' },
+            { id: 'monsoon', title: "7. Monsoon Tempest", poetry: "Let the heavy rains pour and the tempest howl. Beneath the turbulent skies, our shelter is built of unwavering trust, washing away all lingering doubts.", bgTop: "#091217", bgBot: "#1e313d", tTrunk: "#1a1f21", tLeaf: "#1c3836", weather: 'heavy_rain' },
+            { id: 'golden', title: "8. The Golden Hour", poetry: "Caught in the amber embrace of the setting sun, every leaf turns to gold. With you, every fleeting second is frozen into an eternity of flawless warmth.", bgTop: "#3d2105", bgBot: "#874d12", tTrunk: "#2e1c0d", tLeaf: "#ffd059", weather: 'leaves' },
+            { id: 'mystic', title: "9. The Mystic Fog", poetry: "Lost in a sea of white mist, the world fades away into shadows. Yet, I need no map or compass, for my heart instinctively knows the path back to yours.", bgTop: "#181a1c", bgBot: "#343a40", tTrunk: "#0a0a0a", tLeaf: "#6c757d", weather: 'mist' },
+            { id: 'glow', title: "10. Bioluminescent Grove", poetry: "In the deepest shadows, life finds a spectacular way to glow. Like a forest lit by neon dreams, your love brings vibrant, cosmic colors to the darkest corners of my soul.", bgTop: "#010807", bgBot: "#041713", tTrunk: "#0c1f19", tLeaf: "#00ffaa", weather: 'fireflies' }
         ];
 
         const bgCanvas = document.getElementById('bgCanvas');
@@ -138,8 +97,8 @@
         let H = window.innerHeight;
         let currentBiome = 0;
         let particles = [];
+        let isTransitioning = false; // <-- The Magic Lock for Double Tap Bug!
         
-        // Mobile optimization settings
         const isMobile = W < 768;
         const maxParticles = isMobile ? 65 : 150; 
         const treeDepth = isMobile ? 8 : 10;
@@ -152,16 +111,13 @@
         }
         window.addEventListener('resize', resize);
 
-        // Recursive Tree Drawing (Cached for mobile performance)
         function drawTree(ctx, startX, startY, len, angle, depth, biome) {
             if (depth === 0) return;
-            
             ctx.beginPath();
             ctx.moveTo(startX, startY);
             let endX = startX + len * Math.cos(angle);
             let endY = startY + len * Math.sin(angle);
             ctx.lineTo(endX, endY);
-            
             ctx.strokeStyle = depth > 3 ? biome.tTrunk : biome.tLeaf;
             ctx.lineWidth = depth * (isMobile ? 0.7 : 0.9);
             ctx.stroke();
@@ -174,19 +130,16 @@
         function renderBiome(idx) {
             const biome = BIOMES[idx];
             
-            // Draw Background
             let grd = bgCtx.createLinearGradient(0, 0, 0, H);
             grd.addColorStop(0, biome.bgTop);
             grd.addColorStop(1, biome.bgBot);
             bgCtx.fillStyle = grd;
             bgCtx.fillRect(0, 0, W, H);
 
-            // Draw Tree
             treeCtx.clearRect(0, 0, W, H);
             treeCtx.lineCap = "round";
             drawTree(treeCtx, W/2, H, H * (isMobile ? 0.22 : 0.28), -Math.PI / 2, treeDepth, biome);
 
-            // Update Text
             const textContent = document.getElementById('textContent');
             textContent.classList.remove('active');
             setTimeout(() => {
@@ -195,7 +148,6 @@
                 textContent.classList.add('active');
             }, 300);
 
-            // Reset Particles
             particles = [];
             for (let i = 0; i < maxParticles; i++) {
                 particles.push(createParticle(biome.weather, biome));
@@ -255,22 +207,31 @@
             requestAnimationFrame(animateParticles);
         }
 
-        // Tap Interaction
         function nextScene() {
+            if (isTransitioning) return; // Prevent double taps!
+            isTransitioning = true;
+            
             const overlay = document.getElementById('flashOverlay');
             overlay.style.opacity = '1';
             
             setTimeout(() => {
-                currentBiome = (currentBiome + 1) % BIOMES.length;
+                currentBiome++;
+                if (currentBiome >= BIOMES.length) {
+                    currentBiome = 0;
+                }
+                
                 renderBiome(currentBiome);
-                setTimeout(() => overlay.style.opacity = '0', 100);
+                
+                setTimeout(() => {
+                    overlay.style.opacity = '0';
+                    setTimeout(() => { isTransitioning = false; }, 500); // Unlock after everything is done
+                }, 100);
             }, 500);
         }
 
-        document.getElementById('nextBtn').addEventListener('touchstart', nextScene, {passive: true});
-        document.getElementById('nextBtn').addEventListener('click', nextScene);
+        // Only using click to prevent ghost mobile touches firing twice
+        document.getElementById('nextBtn').addEventListener('pointerdown', nextScene);
 
-        // Initialization
         resize();
         animateParticles();
         setTimeout(() => document.getElementById('flashOverlay').style.opacity = '0', 300);
